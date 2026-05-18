@@ -4,11 +4,11 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-Repositorio desarrollado para la práctica de TypeScript del bootcamp, centrado en el uso de tipado estricto, funciones reutilizables, lógica pura y verificación mediante el compilador de TypeScript.
-
 ---
 
 # Descripción del proyecto
+
+Repositorio desarrollado para la práctica de TypeScript del bootcamp, centrado en el uso de tipado estricto, funciones reutilizables, lógica pura y validación mediante el compilador de TypeScript.
 
 El objetivo principal de este proyecto es aplicar TypeScript como herramienta para:
 
@@ -106,7 +106,7 @@ npm run check
 
 ---
 
-## Estructura del proyecto
+# Estructura del proyecto
 
 ```bash
 modulo-1/
