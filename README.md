@@ -109,11 +109,20 @@ npm run check
 # Estructura del proyecto
 
 ```bash
-modulo-1/
+typescript/
 │
-├── src/
-├── package.json
-├── tsconfig.json
+├── modulo-1/
+│   ├── src/
+│   ├── package.json
+│   └── tsconfig.json
+│
+├── modulo-2/
+│   ├── src/
+│   ├── docs/
+│   ├── package.json
+│   └── tsconfig.json
+│
+├── .gitignore
 └── README.md
 ```
 
